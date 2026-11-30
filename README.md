@@ -1,14 +1,13 @@
-<span align="center">
-  
+<div align="center">
+
 # Anas Dharar
 
-</span>
+**Software Engineer · Competitive Programmer**
 
-<i>
+IT @ Walchand College of Engineering
 
-  # Building Stuff
-  
-</i>
+<br>
 
-## Tech I use
-# FastAPI | React | Nextjs | PostgreSQL
+[Website](https://anasdharar.dev) · [LinkedIn](https://linkedin.com/in/anasdharar) · [GitHub](https://github.com/AnasDharar) · [X](https://x.com/anasdharar)
+
+</div>
